@@ -1,0 +1,70 @@
+/* Two equal halves, as in the original Wix strip. */
+.about {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: start;
+  min-height: 827px;
+  padding-bottom: 126px;
+}
+
+.about__text-col {
+  padding: 76px 0 0 14.6%;
+}
+
+.about__text {
+  max-width: 388px;
+  margin-top: 48px;
+  font-family: var(--font-light);
+  font-weight: 300;
+  font-size: 16px;
+  line-height: normal;
+  color: var(--text);
+}
+
+.about__text p {
+  margin: 0;
+}
+
+.about__text p + p {
+  margin-top: 1.15em;
+}
+
+.about__text strong {
+  font-weight: 700;
+}
+
+.about__image-col {
+  padding: 145px 0 0 28.3%;
+}
+
+.about__image {
+  width: 337px;
+  max-width: 100%;
+  height: auto;
+  aspect-ratio: 337 / 504;
+  object-fit: cover;
+}
+
+@media (max-width: 900px) {
+  .about {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    min-height: 0;
+    padding: 32px 20px 80px;
+  }
+
+  .about__text-col,
+  .about__image-col {
+    padding: 0;
+  }
+
+  .about__text {
+    max-width: 600px;
+    margin-top: 28px;
+  }
+
+  .about__image-col {
+    display: flex;
+    justify-content: center;
+  }
+}

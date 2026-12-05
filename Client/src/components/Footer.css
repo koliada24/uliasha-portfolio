@@ -1,0 +1,25 @@
+.footer {
+  background: var(--bg);
+}
+
+.footer__inner {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 15px 3px 15px;
+  min-height: 88.5px;
+}
+
+.footer__inner p {
+  margin: 0;
+  font-family: var(--font-light);
+  font-weight: 300;
+  font-size: 16px;
+  line-height: normal;
+  color: var(--text);
+}
+
+@media (max-width: 1020px) {
+  .footer__inner {
+    padding: 20px;
+  }
+}

@@ -1,0 +1,143 @@
+.header {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  height: 136px;
+  padding: 36px 82px 0;
+}
+
+.header__logo {
+  font-family: var(--font-light);
+  font-weight: 300;
+  font-size: 27px;
+  line-height: 33.5px;
+  color: var(--text);
+}
+
+.header__right {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+}
+
+.header__nav ul {
+  display: flex;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.header__nav a {
+  display: block;
+  padding: 0 36px;
+  font-family: var(--font-light);
+  font-weight: 300;
+  font-size: 16px;
+  line-height: 39.5px;
+  letter-spacing: 0.8px;
+  color: var(--text);
+  transition: color 0.2s ease;
+}
+
+.header__nav a:hover,
+.header__nav a.is-active {
+  color: var(--accent);
+}
+
+.header__social {
+  display: flex;
+  gap: 10px;
+  margin: 3px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.header__social a {
+  display: block;
+  width: 27px;
+  height: 27px;
+  color: var(--text);
+  transition: opacity 0.2s ease;
+}
+
+.header__social a:hover {
+  opacity: 0.7;
+}
+
+.header__social svg {
+  width: 100%;
+  height: 100%;
+}
+
+.header__burger {
+  display: none;
+}
+
+/* Medium screens: tighten spacing */
+@media (max-width: 1200px) {
+  .header {
+    padding-left: 40px;
+    padding-right: 40px;
+  }
+
+  .header__nav a {
+    padding: 0 20px;
+  }
+}
+
+/* Mobile: burger menu */
+@media (max-width: 900px) {
+  .header {
+    height: auto;
+    align-items: center;
+    padding: 20px;
+  }
+
+  .header__burger {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 6px;
+    width: 32px;
+    height: 32px;
+    padding: 0;
+    border: 0;
+    background: none;
+    cursor: pointer;
+  }
+
+  .header__burger span {
+    display: block;
+    height: 2px;
+    background: var(--text);
+  }
+
+  .header__right {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    z-index: 10;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+    padding: 24px 20px 32px;
+    background: var(--bg);
+  }
+
+  .header__right--open {
+    display: flex;
+  }
+
+  .header__nav ul {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .header__nav a {
+    font-size: 20px;
+  }
+}

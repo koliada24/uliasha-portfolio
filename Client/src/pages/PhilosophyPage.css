@@ -1,0 +1,142 @@
+/* Layout mirrors the original Wix page: a 980px content grid centred on the page. */
+
+.philosophy {
+  width: 100%;
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 6px 0 164px;
+}
+
+.philosophy__title {
+  margin: 0;
+  font-family: var(--font-roman);
+  font-weight: 400;
+  font-size: 44px;
+  line-height: 1.4;
+  text-align: center;
+  color: var(--text);
+}
+
+.philosophy__section--development {
+  margin-top: 74px;
+}
+
+.philosophy__row {
+  display: grid;
+  align-items: start;
+}
+
+.philosophy__row--artistic {
+  grid-template-columns: 423px 330px;
+  justify-content: space-between;
+  margin-top: 45px;
+  padding-right: 3px; /* image sits at x 647 → 977 in the 980 grid */
+}
+
+.philosophy__row--development {
+  grid-template-columns: 365px 462px;
+  justify-content: space-between;
+  margin-top: 54px;
+}
+
+.philosophy__image {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+.philosophy__image--artistic {
+  aspect-ratio: 330 / 428;
+}
+
+.philosophy__image--development {
+  aspect-ratio: 365 / 371;
+  margin-top: 12px;
+}
+
+.philosophy__text {
+  font-family: var(--font-light);
+  font-weight: 300;
+  font-size: 18px;
+  color: var(--text);
+}
+
+.philosophy__text p {
+  margin: 0;
+}
+
+.philosophy__text strong {
+  font-weight: 700;
+}
+
+.philosophy__text--justify {
+  line-height: 1.4;
+  text-align: justify;
+}
+
+.philosophy__text--justify p + p {
+  margin-top: 25.2px;
+}
+
+.philosophy__text--normal {
+  line-height: normal;
+}
+
+.philosophy__text--normal p + p {
+  margin-top: 1.15em;
+}
+
+/* Tablet / mobile: stack columns */
+@media (max-width: 1020px) {
+  .philosophy {
+    padding: 16px 20px 80px;
+  }
+
+  .philosophy__title {
+    font-size: 34px;
+  }
+
+  .philosophy__row--artistic,
+  .philosophy__row--development {
+    grid-template-columns: 1fr;
+    justify-items: center;
+    gap: 40px;
+    margin-top: 32px;
+    padding-right: 0;
+  }
+
+  .philosophy__row--development .philosophy__text {
+    order: -1;
+  }
+
+  .philosophy__text {
+    max-width: 600px;
+  }
+
+  .philosophy__image--artistic {
+    max-width: 330px;
+  }
+
+  .philosophy__image--development {
+    max-width: 365px;
+    margin-top: 0;
+  }
+
+  .philosophy__section--development {
+    margin-top: 64px;
+  }
+}
+
+@media (max-width: 480px) {
+  .philosophy__title {
+    font-size: 28px;
+  }
+
+  .philosophy__text {
+    font-size: 16px;
+  }
+
+  .philosophy__text--justify p + p {
+    margin-top: 1.4em;
+  }
+}
