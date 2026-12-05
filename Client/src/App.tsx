@@ -7,6 +7,9 @@ import PortfolioPage from './pages/PortfolioPage'
 import GalleryPage from './pages/GalleryPage'
 import ContactPage from './pages/ContactPage'
 
+// Matches Vite's `base` (e.g. "/uliasha-portfolio/" on GitHub Pages, "/" locally)
+const basename = import.meta.env.BASE_URL.replace(/\/$/, '') || '/'
+
 const router = createBrowserRouter([
   {
     element: <Layout />,
@@ -20,7 +23,7 @@ const router = createBrowserRouter([
       { path: '*', element: <Navigate to="/" replace /> },
     ],
   },
-])
+], { basename })
 
 function App() {
   return <RouterProvider router={router} />
